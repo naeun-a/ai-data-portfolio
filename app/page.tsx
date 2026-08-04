@@ -93,7 +93,11 @@ function DataOrb() {
     >
       <div className="orb-ring ring-one" aria-hidden="true" />
       <div className="orb-ring ring-two" aria-hidden="true" />
-      <img className="hero-portrait" src="/hero-portrait.png" alt="권나은 포트폴리오 프로필" />
+      <img
+        className="hero-portrait"
+        src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/hero-portrait.png`}
+        alt="권나은 포트폴리오 프로필"
+      />
       <span className="orbit-chip chip-one">PYTHON</span>
       <span className="orbit-chip chip-two">VISION</span>
       <span className="orbit-chip chip-three">ANALYSIS</span>

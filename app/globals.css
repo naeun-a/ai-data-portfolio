@@ -1,5 +1,5 @@
-@import "tailwindcss";
 @import url("https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;800;900&family=Noto+Sans+KR:wght@300;400;500;600;700;800;900&display=swap");
+@import "tailwindcss";
 
 :root { --ink: #0c0c0c; --ice: #d7e2ea; --muted: #8d99a3; --paper: #f7f7f4; --violet: #b600a8; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
